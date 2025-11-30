@@ -1,0 +1,14 @@
+{
+  "name": "revertActivityPopup",
+  "title": "revert activity feed popup",
+  "category": [
+    "activity",
+    "appearance"
+  ],
+  "description": "reverts the activity feed popup appearance to the previous design",
+  "preferences": {
+    "enabled": false
+  },
+  "js": true,
+  "css": true
+}

@@ -1,0 +1,27 @@
+{
+  "name": "floatingAvatars",
+  "title": "floating avatars",
+  "description": "replaces the smaller post header avatars with the previous larger floating avatar design",
+  "category": "posts",
+  "preferences": {
+    "enabled": false,
+    "options": {
+      "scroll": {
+        "value": false,
+        "name": "enable avatars scrolling with posts",
+        "type": "toggle"
+      },
+      "showOwnAvatar": {
+        "value": false,
+        "name": "also show the user avatar at the top of the timeline",
+        "type": "toggle"
+      }
+    }
+  },
+  "desktopOnly": true,
+  "js": true,
+  "css": true,
+  "recieveUpdates": [
+    "horizontalNavigation"
+  ]
+}

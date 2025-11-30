@@ -1,0 +1,34 @@
+{
+  "name": "cornerRadii",
+  "title": "corner radii",
+  "description": "changes the corner radii of posts and other dashboard elements",
+  "category": [
+    "dashboard",
+    "appearance"
+  ],
+  "preferences": {
+    "enabled": false,
+    "options": {
+      "radius": {
+        "title": "radius",
+        "type": "range",
+        "min": 0,
+        "max": 12,
+        "value": 8,
+        "step": 1,
+        "unit": "px",
+        "list": [
+          {
+            "value": 0,
+            "label": "0px"
+          },
+          {
+            "value": 12,
+            "label": "12px"
+          }
+        ]
+      }
+    }
+  },
+  "js": true
+}

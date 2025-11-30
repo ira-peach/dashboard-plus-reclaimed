@@ -1,0 +1,152 @@
+{
+  "name": "activityPopupFilter",
+  "title": "activity popup filter",
+  "category": [
+    "activity",
+    "utility"
+  ],
+  "description": "allows filtering what types of notifications appear in each of the activity popup's four tabs",
+  "preferences": {
+    "enabled": false,
+    "options": {
+      "allTab": {
+        "name": "default tab",
+        "tooltip": "choose which type show up in the the 'all' tab",
+        "type": "listSelect",
+        "value": [
+          "followers",
+          "likes",
+          "replies",
+          "mentions",
+          "asks",
+          "reblogs with content",
+          "reblogs without content",
+          "blaze",
+          "gifts",
+          "communities",
+          "conversational notes",
+          "content labels",
+          "gifs",
+          "posts you missed",
+          "new group blog members"
+        ],
+        "options": [
+          "followers",
+          "likes",
+          "replies",
+          "mentions",
+          "asks",
+          "reblogs with content",
+          "reblogs without content",
+          "blaze",
+          "gifts",
+          "communities",
+          "conversational notes",
+          "content labels",
+          "gifs",
+          "posts you missed",
+          "new group blog members"
+        ]
+      },
+      "mentionsTab": {
+        "name": "mentions tab",
+        "type": "listSelect",
+        "value": [
+          "mentions"
+        ],
+        "options": [
+          "followers",
+          "likes",
+          "replies",
+          "mentions",
+          "asks",
+          "reblogs with content",
+          "reblogs without content",
+          "blaze",
+          "gifts",
+          "communities",
+          "conversational notes",
+          "content labels",
+          "gifs",
+          "posts you missed",
+          "new group blog members"
+        ]
+      },
+      "reblogsTab": {
+        "name": "reblogs tab",
+        "type": "listSelect",
+        "value": [
+          "reblogs with content",
+          "reblogs without content"
+        ],
+        "options": [
+          "followers",
+          "likes",
+          "replies",
+          "mentions",
+          "asks",
+          "reblogs with content",
+          "reblogs without content",
+          "blaze",
+          "gifts",
+          "communities",
+          "conversational notes",
+          "content labels",
+          "gifs",
+          "posts you missed",
+          "new group blog members"
+        ]
+      },
+      "repliesTab": {
+        "name": "replies tab",
+        "type": "listSelect",
+        "value": [
+          "replies"
+        ],
+        "options": [
+          "followers",
+          "likes",
+          "replies",
+          "mentions",
+          "asks",
+          "reblogs with content",
+          "reblogs without content",
+          "blaze",
+          "gifts",
+          "communities",
+          "conversational notes",
+          "content labels",
+          "gifs",
+          "posts you missed",
+          "new group blog members"
+        ]
+      },
+      "showFrom": {
+        "name": "show notifications from:",
+        "type": "multiSelect",
+        "options": {
+          "all": {
+            "name": "all users"
+          },
+          "followers": {
+            "name": "your followers"
+          },
+          "following": {
+            "name": "users you follow"
+          },
+          "mutuals": {
+            "name": "your mutuals"
+          }
+        },
+        "value": {
+          "all": true,
+          "followers": true,
+          "following": true,
+          "mutuals": true
+        }
+      }
+    }
+  },
+  "js": true,
+  "css": true
+}

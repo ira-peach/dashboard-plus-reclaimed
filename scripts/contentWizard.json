@@ -1,0 +1,49 @@
+{
+  "name": "contentWizard",
+  "title": "content width",
+  "description": "changes the width and justification of posts and the main content column",
+  "category": [
+    "dashboard",
+    "appearance"
+  ],
+  "preferences": {
+    "enabled": false,
+    "options": {
+      "width": {
+        "title": "content width",
+        "type": "range",
+        "min": 540,
+        "max": 1560,
+        "value": 540,
+        "step": 1,
+        "unit": "px"
+      },
+      "justify": {
+        "title": "justify content",
+        "type": "select",
+        "value": "center",
+        "options": [
+          {
+            "value": "flex-start",
+            "name": "justify left"
+          },
+          {
+            "value": "center",
+            "name": "justify center"
+          },
+          {
+            "value": "flex-end",
+            "name": "justify right"
+          }
+        ]
+      }
+    }
+  },
+  "js": true,
+  "css": true,
+  "desktopOnly": true,
+  "recieveUpdates": [
+    "horizontalNavigation",
+    "floatingAvatars"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "emptySidebar",
+  "title": "empty blog view sidebar behaviour",
+  "description": "choose if or how the blog view sidebar is collapsed when empty",
+  "category": "sidebar",
+  "preferences": {
+    "enabled": false,
+    "options": {
+      "collapseStyle": {
+        "value": "never",
+        "type": "select",
+        "name": "collapse style",
+        "options": [
+          {
+            "value": "never",
+            "name": "never collapse"
+          },
+          {
+            "value": "whenEmpty",
+            "name": "collapse the sidebar when it's empty"
+          },
+          {
+            "value": "force",
+            "name": "always collapse the sidebar"
+          }
+        ]
+      }
+    }
+  },
+  "js": true,
+  "css": true,
+  "desktopOnly": true
+}

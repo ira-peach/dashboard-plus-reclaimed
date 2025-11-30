@@ -1,0 +1,37 @@
+{
+  "name": "hideSidebarContent",
+  "title": "hide sidebar content",
+  "description": "hide specified content in the sidebar",
+  "category": "sidebar",
+  "preferences": {
+    "enabled": true,
+    "options": {
+      "blogRecommendations": {
+        "value": false,
+        "title": "hide blog recommendations",
+        "type": "toggle"
+      },
+      "emptyTagView": {
+        "value": false,
+        "title": "hide empty tag following section",
+        "type": "toggle"
+      },
+      "relatedPosts": {
+        "value": false,
+        "title": "hide related posts",
+        "type": "toggle"
+      },
+      "radar": {
+        "value": false,
+        "title": "hide tumblr radar",
+        "type": "toggle"
+      },
+      "ads": {
+        "value": true,
+        "title": "hide sidebar ads",
+        "type": "toggle"
+      }
+    }
+  },
+  "js": "true"
+}

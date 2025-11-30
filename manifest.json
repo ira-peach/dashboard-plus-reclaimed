@@ -1,0 +1,72 @@
+{
+  "manifest_version": 3,
+  "name": "Dashboard Plus",
+  "version": "1.8.3",
+  "description": "Take control of your Tumblr dashboard!",
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "author": "April Lunarii",
+  "homepage_url": "https://github.com/enchanted-sword/Dashboard-Plus",
+  "permissions": [
+    "storage",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "*://*.tumblr.com/"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "*.js",
+        "*.json",
+        "*.css",
+        "*.svg"
+      ],
+      "matches": [
+        "*://*.tumblr.com/*"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.tumblr.com/*"
+      ],
+      "exclude_matches": [
+        "*://*.tumblr.com/login",
+        "*://*.tumblr.com/register",
+        "*://*.tumblr.com/register?*",
+        "*://*.tumblr.com/privacy/*"
+      ],
+      "run_at": "document_start",
+      "js": [
+        "control/contentScript.js",
+        "libraries/jquery.min.js"
+      ],
+      "css": [
+        "scripts/utility/dashboardElements.css"
+      ]
+    }
+  ],
+  "background": {
+    "scripts": [
+      "control/background.js"
+    ]
+  },
+  "action": {
+    "default_icon": {
+      "48": "icons/icon.svg",
+      "96": "icons/icon.svg"
+    },
+    "default_popup": "meta/menu.html?popup=true"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "dashboardplus@starlight-symposium.neocities.org",
+      "strict_min_version": "121.0"
+    },
+    "gecko_android": {}
+  }
+}

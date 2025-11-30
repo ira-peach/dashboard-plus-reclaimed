@@ -1,0 +1,10 @@
+{
+  "name": "postDebugInfo",
+  "title": "post debug info",
+  "category": "utility",
+  "description": "logs npf data for posts in the browser console",
+  "preferences": {
+    "enabled": false
+  },
+  "js": true
+}

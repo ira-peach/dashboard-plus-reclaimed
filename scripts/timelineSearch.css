@@ -1,0 +1,73 @@
+/*
+// Copyright 2025 dragongirlsnout
+//
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the “Software”), to
+// deal in the Software without restriction, including without limitation the
+// rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+// sell copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+//
+// The above copyright notice and this permission notice shall be included in
+// all copies or substantial portions of the Software.
+//
+// THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+// FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+// IN THE SOFTWARE.
+*/
+.dbplus-timelineSearchContainer {
+  color: rgba(var(--white-on-dark), 0.65);
+  background-color: rgba(var(--white-on-dark), 0.25);
+  border-radius: 8px;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  transition: background-color 0.25s;
+  display: flex;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.dbplus-timelineSearchContainer:focus-within {
+  color: rgb(var(--black));
+  background-color: rgb(var(--white));
+  outline: none;
+  border: none;
+}
+.dbplus-timelineSearchIcon {
+  flex-shrink: 0;
+  justify-content: flex-end;
+  align-items: center;
+  height: 34px;
+  margin-left: 12px;
+  margin-right: 2px;
+  display: flex;
+}
+.dbplus-timelineSearchIcon use {
+  --icon-color-primary: rgba(var(--white-on-dark), 0.65);
+}
+.dbplus-timelineSearchContainer:focus-within .dbplus-timelineSearchIcon use {
+  --icon-color-primary: rgba(var(--black), 0.65);
+}
+#dbplus-timelineSearchTextarea {
+  color: inherit;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 5px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.dbplus-timelineSearchContainer:focus-within
+  #dbplus-timelineSearchTextarea::placeholder {
+  opacity: 0.4;
+}
+
+[data-timeline-id]
+  [data-css~="listTimelineObject"]:has([data-timeline-id-search-hidden]) {
+  display: none;
+}

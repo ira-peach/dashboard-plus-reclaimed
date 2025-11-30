@@ -1,0 +1,98 @@
+/*
+// Copyright 2025 dragongirlsnout
+//
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the “Software”), to
+// deal in the Software without restriction, including without limitation the
+// rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+// sell copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+//
+// The above copyright notice and this permission notice shall be included in
+// all copies or substantial portions of the Software.
+//
+// THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+// FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+// IN THE SOFTWARE.
+*/
+[data-css~="attribution"]>[data-css~="badgeContainer"] {
+  margin-left: 5px;
+}
+
+[data-css~="trailHeader"] [data-css~="size44"]>[data-css~="avatar"] {
+  mask-image: none;
+}
+
+[data-css~="trailHeader"] [data-css~="size44"] [data-css~="badge"] {
+  display: none;
+}
+
+[data-css~="userBlock"],
+[data-css~="userBlock"]>*,
+[data-css~="trailHeader"] [data-css~="rightContent"] {
+  min-height: 32px !important;
+}
+
+[data-css~="userBlock"],
+[data-css~="trailHeader"] [data-css~="rightContent"] {
+  align-items: center;
+}
+
+[data-css~="userBlock"] [data-css~="headline"] {
+  column-gap: 2px;
+}
+
+[data-css~="userBlock"] [data-css~="subheader"] :is([data-css~="info"], [data-css~="separator"]) {
+  display: none;
+}
+
+[data-css~="trailHeader"] [data-css~="rightContent"] {
+  gap: 1rem;
+}
+
+[data-css~="trailHeader"] [data-css~="rightContent"]>[data-css~="button"] {
+  background: none;
+  font-size: .875rem;
+  line-height: 1rem;
+  color: var(--accent);
+}
+
+[data-css~="trailHeader"] [data-css~="rightContent"]>[data-css~="button"]:hover {
+  background: none;
+}
+
+[data-css~="trailHeader"] [data-css~="rightContent"] [data-css~="button"] {
+  padding: 0;
+}
+
+[data-css~="trailHeader"] [data-css~="avatarWrapper"],
+[data-css~="trailHeader"] [data-css~="avatarWrapper"] [data-css~="image"],
+[data-css~="trailHeader"] [data-css~="anonymous"] {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.dbplus-reblogIcon {
+  height: 18px;
+  display: inline-block;
+  transform: translateY(3px);
+  margin: 0 5px;
+}
+
+.dbplus-rebloggedFrom {
+  color: rgba(var(--black), .65);
+  cursor: pointer;
+  word-break: break-word;
+  text-decoration: none;
+  word-wrap: break-word;
+  hyphens: auto;
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: var(--font-family-modern);
+  font-weight: 500;
+  line-height: 1.5rem;
+}

@@ -1,0 +1,11 @@
+{
+  "name": "revertHeaders",
+  "title": "revert post header appearance",
+  "category": "posts",
+  "description": "reverts the post header appearance to feature the reblog icon and always show which blog a post was reblogged from",
+  "preferences": {
+    "enabled": false
+  },
+  "js": true,
+  "css": true
+}

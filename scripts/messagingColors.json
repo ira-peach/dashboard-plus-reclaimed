@@ -1,0 +1,51 @@
+{
+  "name": "messagingColors",
+  "title": "messaging colors",
+  "category": [
+    "messaging",
+    "appearance"
+  ],
+  "description": "customizes the messaging window theme",
+  "extend": true,
+  "preferences": {
+    "enabled": false,
+    "options": {
+      "colorStyle": {
+        "value": "theme",
+        "title": "color style",
+        "type": "select",
+        "options": [
+          {
+            "value": "theme",
+            "name": "use theme colors"
+          },
+          {
+            "value": "blog",
+            "name": "use blog colors"
+          },
+          {
+            "value": "custom",
+            "name": "use custom colors"
+          }
+        ]
+      },
+      "customColors": {
+        "title": "custom colors",
+        "type": "colors",
+        "options": {
+          "messageColor": {
+            "title": "message color"
+          },
+          "backgroundColor": {
+            "title": "background color"
+          },
+          "textColor": {
+            "title": "text color"
+          }
+        }
+      }
+    }
+  },
+  "js": true,
+  "css": true
+}

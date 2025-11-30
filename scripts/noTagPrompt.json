@@ -1,0 +1,10 @@
+{
+  "name": "noTagPrompt",
+  "title": "disable 'post without tags' prompt",
+  "category": "utility",
+  "description": "disables the 'post without tags prompt' that appears once per week when attempting to create a post without tags",
+  "preferences": {
+    "enabled": true
+  },
+  "js": true
+}

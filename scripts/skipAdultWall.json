@@ -1,0 +1,10 @@
+{
+  "name": "skipAdultWall",
+  "title": "skip mature content warning",
+  "category": "utility",
+  "description": "automatically skips the mature content warning displayed before viewing flagged blogs",
+  "preferences": {
+    "enabled": false
+  },
+  "js": true
+}

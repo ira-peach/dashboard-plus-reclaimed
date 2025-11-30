@@ -1,0 +1,35 @@
+/*
+// Copyright 2025 dragongirlsnout
+//
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the “Software”), to
+// deal in the Software without restriction, including without limitation the
+// rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+// sell copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+//
+// The above copyright notice and this permission notice shall be included in
+// all copies or substantial portions of the Software.
+//
+// THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+// FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+// IN THE SOFTWARE.
+*/
+[data-css~="conversationWindow"] {
+  [data-css~="messages"] { background: rgb(var(--dbplus-backgroundColor)); }
+  [data-css~="headerDesktop"] { background: rgb(var(--dbplus-headerBackground)); }
+  [data-css~="statusWithCaption"] { color: rgb(var(--dbplus-linkColor)) !important; }
+  [data-css~="timestamp"] { color: rgba(var(--dbplus-timestampColor), .6) }
+  [data-css~="name"], [data-css~="description"], 
+  [data-css~="descriptionContainer"] { color: rgb(var(--dbplus-timestampColor)) !important; }
+  [data-css~="messageText"], [data-css~="messagePost"] [data-css~="header"],
+  [data-css~="headerPreview"] [data-css~="action"] {
+    background: rgb(var(--dbplus-messageBackground)) !important;
+    color: rgb(var(--dbplus-titleColor)) !important;
+  }
+  [data-css~="headerPreview"] [data-css~="summary"] { color: rgba(var(--dbplus-titleColor), .6) !important; }
+}

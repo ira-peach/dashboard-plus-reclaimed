@@ -1,0 +1,13 @@
+{
+  "name": "votelessResults",
+  "title": "show poll results without voting",
+  "category": [
+    "posts",
+    "utility"
+  ],
+  "description": "displays current poll standings on polls without requiring the user to vote beforehand",
+  "preferences": {
+    "enabled": false
+  },
+  "js": true
+}

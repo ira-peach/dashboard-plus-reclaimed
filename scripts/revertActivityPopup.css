@@ -1,0 +1,113 @@
+/*
+// Copyright 2025 dragongirlsnout
+//
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the “Software”), to
+// deal in the Software without restriction, including without limitation the
+// rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+// sell copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+//
+// The above copyright notice and this permission notice shall be included in
+// all copies or substantial portions of the Software.
+//
+// THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+// FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+// IN THE SOFTWARE.
+*/
+[data-css="activityPopover"] :is([data-css~="tabsContainer"],
+  [data-css~="root"][data-css~="scrollable"],
+  [role="tablist"]) {
+  padding: 0 !important;
+}
+
+[data-css="activityPopover"] [role="tablist"] [data-css~="tab"] {
+  flex-grow: 1;
+  font-size: 1rem !important;
+  line-height: 1.5 !important;
+  padding: 8px !important;
+  border-radius: unset !important;
+  background: none !important;
+}
+
+[data-css="activityPopover"] [role="tablist"] [data-css~="tab"][aria-selected="true"] {
+  color: var(--accent) !important;
+  box-shadow: inset 0px -2px 0px var(--accent);
+}
+
+[data-css="activityPopover"] [role="tablist"] [data-css~="tab"]:first-of-type [tabindex] {
+  font-size: 0;
+}
+
+[data-css="activityPopover"] [role="tablist"] [data-css~="tab"]:first-of-type [tabindex]:after {
+  content: "All";
+  font-size: 1rem;
+}
+
+[data-css="activityPopover"] [data-css~="scrollableContent"]::after {
+  content: none;
+}
+
+[role="tabpanel"] {
+  [data-css~="dateSeparator"] {
+    background: rgba(var(--black), 0.07) !important;
+    padding: 8px 16px !important;
+  }
+
+  [data-css~="backgroundColor"] {
+    border-top: 1px solid rgba(var(--black), 0.13);
+  }
+
+  [data-css~="avatarWrapper"] [data-css~="avatar"],
+  [data-css~="anonymousAvatar"],
+  [data-css~="avatar"] img {
+    height: 25px !important;
+    width: 25px !important;
+  }
+
+  [data-css~="verticallyCentered"] {
+    align-self: start !important;
+  }
+
+  [data-css~="avatarWrapperInner"],
+  [data-css~="circleAvatar"] {
+    border-radius: 3px !important;
+  }
+
+  [data-css~="badge"] [data-css~="border"],
+  [data-css~="rollupBadge"] [data-css~="border"],
+  [data-css~="rollupAvatar"] {
+    border: none !important;
+  }
+
+  [data-css~="underlined"] span {
+    text-decoration: none !important;
+  }
+
+  [data-css~="tumblelogName blogLink"] {
+    font-weight: 500;
+  }
+}
+
+[role="tabpanel"] [data-css~="backgroundColor"] {
+  border-top: 1px solid rgba(var(--black), 0.13);
+}
+
+[data-css~="buttonToActivity"] {
+  border-top: 1px var(--content-tint-strong) solid;
+  padding: 0 !important;
+  height: 30px !important;
+  display: flex;
+  align-items: center;
+}
+
+[data-css~="buttonToActivity"] a {
+  background: none !important;
+  border-radius: 0;
+  color: rgba(var(--black), 0.65) !important;
+  padding: 0;
+}

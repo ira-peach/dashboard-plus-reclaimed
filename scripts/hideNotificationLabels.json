@@ -1,0 +1,21 @@
+{
+  "name": "hideNotificationLabels",
+  "title": "hide notification labels",
+  "category": "activity",
+  "preferences": {
+    "enabled": false,
+    "options": {
+      "mutuals": {
+        "value": false,
+        "title": "hide mutual labels",
+        "type": "toggle"
+      },
+      "following": {
+        "value": false,
+        "title": "hide following labels",
+        "type": "toggle"
+      }
+    }
+  },
+  "js": true
+}

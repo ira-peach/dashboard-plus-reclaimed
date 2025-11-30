@@ -1,0 +1,96 @@
+/*
+// Copyright 2025 dragongirlsnout
+//
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the “Software”), to
+// deal in the Software without restriction, including without limitation the
+// rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+// sell copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+//
+// The above copyright notice and this permission notice shall be included in
+// all copies or substantial portions of the Software.
+//
+// THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+// FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+// IN THE SOFTWARE.
+*/
+[data-css~="conversationWindow"] {
+  --dbplus-messagingScale: 1;
+  border-radius: 5px;
+  width: calc(280px * var(--dbplus-messagingScale));
+  height: calc(500px * var(--dbplus-messagingScale));
+  max-height: calc(100vh - 80px);
+
+  [data-css~="headerDesktop"] {
+    border-radius: 5px 5px 0 0;
+    background: rgba(255, 255, 255, .1);
+    backdrop-filter: blur(6px);
+    padding: 8px;
+  }
+
+  [data-css~="footer"] {
+    padding: 4px;
+    border-radius: 0 0 5px 5px;
+  }
+
+  [data-css~="timestamp"] {
+    text-align: center;
+    margin: 14px 0;
+    font-size: 14px;
+  }
+
+  [data-css~="participant"] {
+    padding-left: 8px;
+  }
+}
+
+[data-css~="message"] {
+  img {
+    width: 100% !important;
+  }
+
+  [data-css~="messagePost"] [data-css~="header"] {
+    border-radius: 5px
+  }
+
+  [data-css~="messagePost hasMediaPreview"] [data-css~="header"] {
+    border-radius: 5px 5px 0 0;
+  }
+
+  [data-css~="messageText"] {
+    border-radius: 5px;
+  }
+
+  [data-css~="thumbnail"] {
+    border-radius: 0 0 5px 5px;
+  }
+
+  [data-css~="bubble"] {
+    position: relative;
+    padding-right: 0 !important;
+    padding-left: 36px !important;
+    margin-left: 0 !important;
+  }
+}
+
+[data-css~="conversation"] [data-css~="textareaContainer"] {
+  border-radius: 3px;
+}
+
+[data-css~="minimizedConversation"] {
+  [data-css~="avatarWrapper"] {
+    background: transparent !important;
+    padding: 0 !important;
+  }
+
+  [data-css~="avatar"],
+  img {
+    width: 48px !important;
+    height: 48px !important;
+  }
+}
